@@ -1,0 +1,59 @@
+# XcodeGen spec — generates OnFinal.xcodeproj.
+# Install: `brew install xcodegen`, then run `xcodegen generate` in ios/.
+# (The .xcodeproj is gitignored; regenerate it from this file.)
+
+name: OnFinal
+options:
+  bundleIdPrefix: com.onfinal
+  deploymentTarget:
+    iOS: "16.0"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+
+targets:
+  OnFinal:
+    type: application
+    platform: iOS
+    sources:
+      - path: OnFinal
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.onfinal.app
+        PRODUCT_NAME: OnFinal
+        TARGETED_DEVICE_FAMILY: "2"        # iPad only (iPad-first MVP)
+        GENERATE_INFOPLIST_FILE: "YES"
+        INFOPLIST_KEY_UILaunchScreen_Generation: "YES"
+        INFOPLIST_KEY_CFBundleDisplayName: OnFinal
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown"
+
+  OnFinalTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: OnFinalTests
+      # Bundle the read-only artifacts into the test bundle so the
+      # resolveIdentifier tests can open them via Bundle(for:).
+      - path: OnFinal/Resources
+        buildPhase: resources
+    dependencies:
+      - target: OnFinal
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: "YES"
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/OnFinal.app/OnFinal"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+
+schemes:
+  OnFinal:
+    build:
+      targets:
+        OnFinal: all
+        OnFinalTests: [test]
+    test:
+      targets:
+        - OnFinalTests

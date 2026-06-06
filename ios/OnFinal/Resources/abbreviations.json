@@ -1,0 +1,194 @@
+{
+  "ALSF1": {
+    "category": "approach_lighting",
+    "expansion": "Approach Lighting System with Sequenced Flashing Lights (Cat I)"
+  },
+  "ALSF2": {
+    "category": "approach_lighting",
+    "expansion": "Approach Lighting System with Sequenced Flashing Lights (Cat II)"
+  },
+  "ASOS": {
+    "category": "frequency",
+    "expansion": "Automated Surface Observing System"
+  },
+  "ASPH": {
+    "category": "surface",
+    "expansion": "Asphalt"
+  },
+  "ASPH-CONC": {
+    "category": "surface",
+    "expansion": "Asphalt over Concrete"
+  },
+  "ASPH-G": {
+    "category": "surface",
+    "expansion": "Asphalt, Good condition"
+  },
+  "ATIS": {
+    "category": "frequency",
+    "expansion": "Automatic Terminal Information Service"
+  },
+  "AWOS": {
+    "category": "frequency",
+    "expansion": "Automated Weather Observing System"
+  },
+  "BSC": {
+    "category": "marking",
+    "expansion": "Basic Markings"
+  },
+  "CONC": {
+    "category": "surface",
+    "expansion": "Concrete"
+  },
+  "CONC-G": {
+    "category": "surface",
+    "expansion": "Concrete, Good condition"
+  },
+  "CTAF": {
+    "category": "frequency",
+    "expansion": "Common Traffic Advisory Frequency"
+  },
+  "DIRT": {
+    "category": "surface",
+    "expansion": "Dirt"
+  },
+  "GCO": {
+    "category": "frequency",
+    "expansion": "Ground Communication Outlet"
+  },
+  "GRASS": {
+    "category": "surface",
+    "expansion": "Grass"
+  },
+  "GRVL": {
+    "category": "surface",
+    "expansion": "Gravel"
+  },
+  "HIRL": {
+    "category": "lighting",
+    "expansion": "High Intensity Runway Lights"
+  },
+  "LIRL": {
+    "category": "lighting",
+    "expansion": "Low Intensity Runway Lights"
+  },
+  "MA": {
+    "category": "ownership",
+    "expansion": "Military (Army)"
+  },
+  "MALS": {
+    "category": "approach_lighting",
+    "expansion": "Medium Intensity Approach Lighting System"
+  },
+  "MALSF": {
+    "category": "approach_lighting",
+    "expansion": "Medium Intensity Approach Lighting System with Sequenced Flashing Lights"
+  },
+  "MALSR": {
+    "category": "approach_lighting",
+    "expansion": "Medium Intensity Approach Lighting System with Runway Alignment Indicator Lights"
+  },
+  "MIRL": {
+    "category": "lighting",
+    "expansion": "Medium Intensity Runway Lights"
+  },
+  "MN": {
+    "category": "ownership",
+    "expansion": "Military (Navy)"
+  },
+  "MR": {
+    "category": "ownership",
+    "expansion": "Military (Air Force)"
+  },
+  "NONE": {
+    "category": "lighting",
+    "expansion": "No Lighting"
+  },
+  "NPI": {
+    "category": "marking",
+    "expansion": "Non-Precision Instrument Markings"
+  },
+  "NRS": {
+    "category": "marking",
+    "expansion": "Numbers Only Markings"
+  },
+  "NSTD": {
+    "category": "lighting",
+    "expansion": "Non-Standard Lighting"
+  },
+  "NSTD-M": {
+    "category": "marking",
+    "expansion": "Non-Standard Markings"
+  },
+  "ODALS": {
+    "category": "approach_lighting",
+    "expansion": "Omnidirectional Approach Lighting System"
+  },
+  "PAPI": {
+    "category": "lighting",
+    "expansion": "Precision Approach Path Indicator"
+  },
+  "PCL": {
+    "category": "lighting",
+    "expansion": "Pilot Controlled Lighting"
+  },
+  "PIR": {
+    "category": "marking",
+    "expansion": "Precision Instrument Markings"
+  },
+  "PR": {
+    "category": "ownership",
+    "expansion": "Privately Owned"
+  },
+  "PRIVATE": {
+    "category": "facility_use",
+    "expansion": "Private Use"
+  },
+  "PU": {
+    "category": "ownership",
+    "expansion": "Publicly Owned"
+  },
+  "PUBLIC": {
+    "category": "facility_use",
+    "expansion": "Open to the Public"
+  },
+  "RAIL": {
+    "category": "approach_lighting",
+    "expansion": "Runway Alignment Indicator Lights"
+  },
+  "RCO": {
+    "category": "frequency",
+    "expansion": "Remote Communications Outlet"
+  },
+  "REIL": {
+    "category": "lighting",
+    "expansion": "Runway End Identifier Lights"
+  },
+  "SSALF": {
+    "category": "approach_lighting",
+    "expansion": "Simplified Short Approach Lighting System with Sequenced Flashing Lights"
+  },
+  "SSALR": {
+    "category": "approach_lighting",
+    "expansion": "Simplified Short Approach Lighting System with Runway Alignment Indicator Lights"
+  },
+  "TOWER": {
+    "category": "frequency",
+    "expansion": "Air Traffic Control Tower"
+  },
+  "TURF": {
+    "category": "surface",
+    "expansion": "Turf / Grass"
+  },
+  "UNICOM": {
+    "category": "frequency",
+    "expansion": "Universal Communications (Aeronautical Advisory)"
+  },
+  "VASI": {
+    "category": "lighting",
+    "expansion": "Visual Approach Slope Indicator"
+  },
+  "WATER": {
+    "category": "surface",
+    "expansion": "Water"
+  }
+}

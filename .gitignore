@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# NASR pipeline build outputs (regenerate with `make db`).
+# Downloaded cycle is large; the committed copies the app ships live in
+# ios/OnFinal/Resources/.
+pipeline/data/cycle/
+pipeline/out/airports.sqlite
+pipeline/out/abbreviations.json
+
+# macOS / Xcode
+.DS_Store
+ios/build/
+ios/DerivedData/
+*.xcuserstate
+
+# Generated Xcode project (regenerate with `xcodegen generate`).
+ios/**/*.xcodeproj
